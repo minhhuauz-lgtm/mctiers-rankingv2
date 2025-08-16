@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #161b22;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffb400;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #aaa;
+}
+nav a.active {
+  color: white;
+  font-weight: bold;
+}
+
+header input {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.tabs {
+  display: flex;
+  background: #161b22;
+  padding: 10px;
+}
+.tabs button {
+  background: none;
+  border: none;
+  color: #aaa;
+  margin-right: 15px;
+  cursor: pointer;
+}
+.tabs button.active {
+  color: white;
+  font-weight: bold;
+  border-bottom: 2px solid #ffb400;
+}
+
+main {
+  padding: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th {
+  text-align: left;
+  padding: 10px;
+  background: #161b22;
+}
+td {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+.rank.gold { color: gold; font-weight: bold; }
+.rank.silver { color: silver; font-weight: bold; }
+.rank.bronze { color: #cd7f32; font-weight: bold; }
+
+td img {
+  border-radius: 4px;
+  margin-right: 10px;
+}
+td div {
+  display: inline-block;
+  vertical-align: middle;
+}
+.name { display: block; font-weight: bold; }
+.title { display: block; font-size: 12px; color: #888; }
+
+.region {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+.region.red { background: #8b0000; }
+.region.green { background: #006400; }
